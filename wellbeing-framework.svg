@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<circle cx="450" cy="205" r="86" fill="#1e3a5f"/>
+<text x="450" y="192" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">COPE</text>
+<text x="450" y="216" text-anchor="middle" font-size="12" fill="#fff" opacity="0.85">认知减负与</text>
+<text x="450" y="234" text-anchor="middle" font-size="12" fill="#fff" opacity="0.85">心理支持机制</text>
+<rect x="95" y="70" width="245" height="130" rx="12" fill="#2a9d8f" fill-opacity="0.08" stroke="#2a9d8f" stroke-width="1.5"/>
+<text x="111" y="100" font-size="15" font-weight="bold" fill="#2a9d8f">C · 核查</text>
+<text x="111" y="120" font-size="10" fill="#6b7280">Evidence Check</text>
+<text x="111" y="144" font-size="11" fill="#2b2d42">· AI 输出标注来源</text>
+<text x="111" y="163" font-size="11" fill="#2b2d42">· 双人事实复核</text>
+<text x="111" y="182" font-size="11" fill="#2b2d42">· 错误案例复盘</text>
+<line x1="340" y1="135.0" x2="364" y2="205" stroke="#2a9d8f" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+<rect x="560" y="70" width="245" height="130" rx="12" fill="#e9c46a" fill-opacity="0.08" stroke="#e9c46a" stroke-width="1.5"/>
+<text x="576" y="100" font-size="15" font-weight="bold" fill="#e9c46a">O · 减负</text>
+<text x="576" y="120" font-size="10" fill="#6b7280">Offload</text>
+<text x="576" y="144" font-size="11" fill="#2b2d42">· 模板与自动化</text>
+<text x="576" y="163" font-size="11" fill="#2b2d42">· 削减重复事务</text>
+<text x="576" y="182" font-size="11" fill="#2b2d42">· 保护深度工作</text>
+<line x1="805" y1="135.0" x2="536" y2="205" stroke="#e9c46a" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+<rect x="95" y="255" width="245" height="130" rx="12" fill="#e76f51" fill-opacity="0.08" stroke="#e76f51" stroke-width="1.5"/>
+<text x="111" y="285" font-size="15" font-weight="bold" fill="#e76f51">P · 支持</text>
+<text x="111" y="305" font-size="10" fill="#6b7280">Peer Support</text>
+<text x="111" y="329" font-size="11" fill="#2b2d42">· 同伴反思圈</text>
+<text x="111" y="348" font-size="11" fill="#2b2d42">· 情绪倾诉通道</text>
+<text x="111" y="367" font-size="11" fill="#2b2d42">· 心理专业转介</text>
+<line x1="340" y1="320.0" x2="364" y2="205" stroke="#e76f51" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+<rect x="560" y="255" width="245" height="130" rx="12" fill="#1e3a5f" fill-opacity="0.08" stroke="#1e3a5f" stroke-width="1.5"/>
+<text x="576" y="285" font-size="15" font-weight="bold" fill="#1e3a5f">E · 赋能</text>
+<text x="576" y="305" font-size="10" fill="#6b7280">Empower</text>
+<text x="576" y="329" font-size="11" fill="#2b2d42">· 提示词素养培训</text>
+<text x="576" y="348" font-size="11" fill="#2b2d42">· 角色边界共识</text>
+<text x="576" y="367" font-size="11" fill="#2b2d42">· 心理安全文化</text>
+<line x1="805" y1="320.0" x2="536" y2="205" stroke="#1e3a5f" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+<text x="450" y="405" text-anchor="middle" font-size="12" fill="#6b7280">图 5　职场福祉创新方案：COPE 框架（设计思维 × 文化冰山 × 心理健康框架）</text>
+</svg>
